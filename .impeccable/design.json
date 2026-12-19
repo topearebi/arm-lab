@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T22:10:00Z",
+  "title": "Design System: Armature Labs",
+  "extensions": {
+    "colorMeta": {
+      "copper": { "role": "primary", "displayName": "Copper", "canonical": "#CF7A35", "tonalRamp": ["#3A2410", "#5A3819", "#7A4C22", "#9C602B", "#CF7A35", "#DB9A62", "#E8BB94", "#F5DCC7"] },
+      "graphite": { "role": "neutral", "displayName": "Graphite", "canonical": "#0E1116", "tonalRamp": ["#0E1116", "#161B22", "#1B2029", "#232A35", "#2C3542", "#5B6472", "#8A94A6", "#EEF1F5"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero headline only." },
+      "heading": { "displayName": "Heading", "purpose": "Section titles." },
+      "body": { "displayName": "Body", "purpose": "Lede and prose." },
+      "label": { "displayName": "Label", "purpose": "Tabs, captions, URLs, numbers." }
+    },
+    "shadows": [
+      { "name": "plate-lift", "value": "0 26px 60px rgba(0,0,0,0.45)", "purpose": "The work device plate, seating the light screenshot on the dark sheet." }
+    ],
+    "motion": [
+      { "name": "rise", "value": "0.7s cubic-bezier(0.165, 0.84, 0.44, 1)", "purpose": "The work window's single entrance." },
+      { "name": "crossfade", "value": "0.22s ease", "purpose": "The screenshot crossfade on tab switch." }
+    ],
+    "breakpoints": [
+      { "name": "wide", "value": "1080px" },
+      { "name": "narrow", "value": "640px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one primary action: start a build.",
+      "html": "<a class=\"ds-btn\" href=\"#enquire\">Start a build <span aria-hidden=\"true\">&rarr;</span></a>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; gap:12px; background:#CF7A35; color:#180d04; font-family:Archivo,sans-serif; font-weight:600; font-size:15px; padding:15px 24px; border-radius:3px; text-decoration:none; transition:background .15s ease; } .ds-btn:hover { background:#B4662A; } .ds-btn:focus-visible { outline:3px solid #CF7A35; outline-offset:3px; }"
+    },
+    {
+      "name": "App Tabs",
+      "kind": "nav",
+      "description": "Mono tab row switching the device plate; active tab carries a copper rule.",
+      "html": "<div class=\"ds-tabs\"><button aria-selected=\"true\">Hub</button><button aria-selected=\"false\">Rally</button></div>",
+      "css": ".ds-tabs { display:flex; gap:30px; border-bottom:1px solid #2C3542; } .ds-tabs button { background:none; border:0; padding:0 0 14px; margin-bottom:-15px; font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:#8A94A6; position:relative; cursor:pointer; } .ds-tabs button[aria-selected=\"true\"] { color:#EEF1F5; } .ds-tabs button[aria-selected=\"true\"]::after { content:\"\"; position:absolute; left:0; right:0; bottom:0; height:2px; background:#CF7A35; }"
+    },
+    {
+      "name": "Work Row",
+      "kind": "card",
+      "description": "A ruled list row for one shipped app; not a card.",
+      "html": "<a class=\"ds-row\" href=\"https://hub.topearebi.com\"><span>01</span><span>Hub</span><span>A local-first launchpad for links, tasks and notes.</span><span>hub.topearebi.com</span></a>",
+      "css": ".ds-row { display:grid; grid-template-columns:44px 180px 1fr 220px; gap:24px; align-items:baseline; padding:24px 4px; border-bottom:1px solid #2C3542; text-decoration:none; color:#EEF1F5; } .ds-row:hover { background:#1B2029; } .ds-row span:first-child { font-family:'IBM Plex Mono',monospace; font-size:12px; color:#CF7A35; } .ds-row span:last-child { font-family:'IBM Plex Mono',monospace; font-size:12px; color:#8A94A6; text-align:right; }"
+    },
+    {
+      "name": "Device Plate",
+      "kind": "custom",
+      "description": "The focal object: a real live-app screenshot with a mono caption foot.",
+      "html": "<a class=\"ds-plate\" href=\"https://hub.topearebi.com\"><img src=\"assets/plates/window-screen.png\" alt=\"The Hub app\"></a>",
+      "css": ".ds-plate { display:block; border:1px solid #2C3542; border-radius:8px; overflow:hidden; background:#e9ece4; box-shadow:0 26px 60px rgba(0,0,0,0.45); } .ds-plate img { width:100%; height:auto; display:block; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Drafting Sheet",
+    "overview": "The page reads like an engineering drawing of a studio: a graphite sheet, one copper rule doing real work, and measured mono labels annotating the parts. It carries the Armature brand's technical-schematic character without costuming: the diagram is the page, not decoration on it.",
+    "keyCharacteristics": [
+      "Graphite ground with a single copper accent doing real work.",
+      "Hairline rules as the only structure; mono labels as the annotation layer.",
+      "One live device window as the focal object, not a wall of screenshots."
+    ],
+    "rules": [
+      { "name": "The One Copper Rule", "body": "Copper is an accent, never a field. If copper covers more than a tab underline, a button, and a few numerals, it has become decoration and must be pulled back.", "section": "colors" }
+    ],
+    "dos": [
+      "Do keep the two-column hero: set text beside one live device window.",
+      "Do let copper do real work: the active tab, the primary action, the numerals.",
+      "Do use IBM Plex Mono for every label, number and URL, uppercase with 0.14em tracking.",
+      "Do use real screenshots of the live apps, cropped to remove their own chrome."
+    ],
+    "donts": [
+      "Don't add kickers, eyebrows, or section numbers.",
+      "Don't arrange the apps as a row of equal icon-and-text cards.",
+      "Don't use gradient text, glass, or blur as decoration.",
+      "Don't let copper become a field or cover more than an accent."
+    ]
+  }
+}

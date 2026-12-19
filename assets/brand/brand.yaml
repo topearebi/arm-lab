@@ -1,0 +1,56 @@
+schema: 1
+name: Armature
+handle: '@armatureops'
+status: final   # palette, type and mark re-signed 18 Nov; identity closed
+# Palette: screen token set + paper token set (see references/brand-colour-system.md).
+# Decision (Tope, 18 Nov, re-decided): accent A copper #CF7A35 kept; raised darkened to
+# #1F2630 so the accent clears 4.5:1 as body text on it. Graphite and off-white are the
+# two colours sampled from the mark (#0E1116 / #EEF1F5).
+# Mark (Tope, 18 Nov): neutral only, no copper in the mark; copper lives in the lockup.
+# Lockup = mark + wordmark + copper rule (dark #CF7A35, light #9C5230), built by
+# /workspace/scripts/armature-lockup.py into brand/lockup/ (not in pack/, which the generator owns).
+# Earlier decision (14 Nov): palette A copper on graphite; type 1 Archivo + IBM Plex Mono; mark 1 Frame.
+palette:
+  # screen set
+  background: '#0E1116'
+  surface: '#1B2029'
+  raised: '#1F2630'
+  border: '#2C3542'
+  border_strong: '#5B6472'
+  text: '#EEF1F5'
+  text_soft: '#B7C0CE'
+  muted: '#8A94A6'
+  accent: '#CF7A35'
+  accent_hover: '#B4662A'
+  accent_wash: '#2A1C12'
+  # paper set (proposals, invoices, PDFs)
+  paper: '#FFFFFF'
+  paper_alt: '#F4F5F7'
+  hairline: '#DDE1E6'
+  ink: '#12161C'
+  ink_soft: '#333D4B'
+  ink_muted: '#5B6472'
+  paper_accent: '#9C5230'
+  paper_accent_deep: '#7A3F25'
+  # status colours: never used as brand
+  ok: '#4ADE80'
+  warn: '#FACC15'
+  error: '#F87171'
+# fonts: starter-pack entries (display/body/mono) plus the content-pipeline family names
+fonts:
+  display: {family: Archivo, file: fonts/Archivo-700.ttf}
+  body: {family: Archivo, file: fonts/Archivo-400.ttf}
+  mono: {family: IBM Plex Mono, file: fonts/IBMPlexMono-400.ttf}
+  heading: Archivo
+  stack: "Archivo, Helvetica Neue, Arial, sans-serif"
+  stack_mono: "IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace"
+mark: mark.svg
+# content-pipeline kit passthrough
+layout_default: type-card
+formats_default:
+- portrait
+- link
+image:
+  style: technical schematic, clean functional diagram lines, dark blueprint minimalism, precise light
+  model: google/gemini-3.1-flash-image
+  model_people: openai/gpt-image-2

@@ -1,110 +1,134 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Armature Labs · Software Architecture, Digital Tools &amp; R&amp;D</title>
-  <style>
-    :root {
-      --bg: #0d0e11;
-      --card-bg: #14161b;
-      --border: #232730;
-      --text-main: #e6e8eb;
-      --text-muted: #8b929e;
-      --accent: #f3f4f6;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text-main);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 100vh;
-      padding: 1.5rem;
-    }
-    .card {
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      max-width: 480px;
-      width: 100%;
-      padding: 2.25rem;
-    }
-    .badge {
-      font-size: 0.72rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      margin-bottom: 0.75rem;
-    }
-    h1 {
-      font-size: 1.35rem;
-      font-weight: 600;
-      letter-spacing: -0.01em;
-      margin-bottom: 0.85rem;
-    }
-    p {
-      color: var(--text-muted);
-      font-size: 0.92rem;
-      line-height: 1.55;
-      margin-bottom: 1.75rem;
-    }
-    .actions {
-      display: flex;
-      flex-direction: column;
-      gap: 0.65rem;
-      margin-bottom: 2rem;
-    }
-    a.btn {
-      display: block;
-      text-align: center;
-      padding: 0.7rem 1rem;
-      font-size: 0.88rem;
-      font-weight: 500;
-      text-decoration: none;
-      border-radius: 5px;
-      transition: background 0.15s ease;
-    }
-    a.btn-primary {
-      background: var(--accent);
-      color: #0d0e11;
-    }
-    a.btn-primary:hover { background: #ffffff; }
-    a.btn-secondary {
-      border: 1px solid var(--border);
-      color: var(--text-main);
-    }
-    a.btn-secondary:hover { background: #1c2027; }
-    footer {
-      border-top: 1px solid var(--border);
-      padding-top: 1.25rem;
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      line-height: 1.5;
-    }
-  </style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <title>Armature Labs: apps people use</title>
+  <meta name="description" content="Armature Labs designs and builds apps people use: installable, offline-first web apps that need no account. Four live examples, and one clear way to start a build." />
+  <meta name="theme-color" content="#0E1116" />
+  <link rel="icon" href="assets/brand/icon/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="assets/brand/icon/armature-icon-180.png" />
+  <meta property="og:title" content="Armature Labs: apps people use" />
+  <meta property="og:description" content="We design and build installable, offline-first web apps that need no account. Four live examples." />
+  <meta property="og:image" content="assets/brand/card-1200x630.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
 </head>
 <body>
+  <a class="skip" href="#work">Skip to work</a>
 
-  <main class="card">
-    <div class="badge">ARM/LAB · Digital Tools</div>
-    <h1>Armature Labs</h1>
-    <p>
-      Custom web applications, digital tools, and internal software research.
-    </p>
+  <header class="top">
+    <a class="brand" href="./" aria-label="Armature Labs home">
+      <img src="assets/brand/armature-mark.svg" width="28" height="28" alt="" />
+      <b>Armature Labs</b>
+    </a>
+    <nav aria-label="Page">
+      <a href="#work">Work</a>
+      <a href="#how">How we build</a>
+      <a href="#enquire">Enquire</a>
+    </nav>
+  </header>
 
-    <div class="actions">
-      <a href="mailto:dev@labs.armatureops.co.uk" class="btn btn-primary">Direct Brand Inquiries</a>
-      <a href="https://armatureops.co.uk" class="btn btn-secondary">Armature Operations Ltd &rarr;</a>
-    </div>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <h1 id="hero-title">We design and build apps <em>people use.</em></h1>
+        <p class="lede">Tell us what you want built. We design it, build it, and ship it as an installable web app that works offline and needs no account.</p>
+        <ul class="points">
+          <li><b>01</b><span>Installable, offline-first, no account. Your data stays yours.</span></li>
+          <li><b>02</b><span>Accessible to WCAG 2.2 AA, on phone and desktop alike.</span></li>
+          <li><b>03</b><span>One operator, design through deploy. No agency overhead.</span></li>
+        </ul>
+        <a class="btn" href="#enquire">Start a build <span aria-hidden="true">&rarr;</span></a>
+        <p class="fine">dev@labs.armatureops.co.uk &middot; usually a reply within a day</p>
+      </div>
 
-    <footer>
-      Armature Media is a trading name of Armature Operations Limited.<br>
-      Registered in England & Wales · Company No. 17432998<br>
-    </footer>
+      <div class="hero__work" id="window">
+        <div class="tabs" role="tablist" aria-label="Shipped apps">
+          <button role="tab" aria-selected="true" data-app="hub" data-url="hub.topearebi.com" id="tab-hub" aria-controls="shot">Hub</button>
+          <button role="tab" aria-selected="false" data-app="rally" data-url="rally.topearebi.com" id="tab-rally" aria-controls="shot">Rally</button>
+          <button role="tab" aria-selected="false" data-app="readover" data-url="readover.topearebi.com" id="tab-readover" aria-controls="shot">Readover</button>
+          <button role="tab" aria-selected="false" data-app="reflex" data-url="reflex.topearebi.com" id="tab-reflex" aria-controls="shot">Reflex</button>
+        </div>
+        <a class="shot" id="shot" href="https://hub.topearebi.com" target="_blank" rel="noopener">
+          <img src="assets/plates/window-screen.png" width="1800" height="626" alt="The Hub app: a search bar above a set of saved bookmark tiles." />
+        </a>
+        <div class="cap">
+          <span class="live">Live</span>
+          <span id="cap-url">hub.topearebi.com</span>
+          <span>Open &rarr;</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <h2 id="work-title">Four apps, all live</h2>
+      <p class="work__lede">Every one is running now. Open any of them, install it, and use it offline.</p>
+      <ul class="rows">
+        <li>
+          <a href="https://hub.topearebi.com" target="_blank" rel="noopener">
+            <span class="rows__num">01</span>
+            <span class="rows__name">Hub</span>
+            <span class="rows__desc">A local-first launchpad for links, tasks and notes. No telemetry at all.</span>
+            <span class="rows__url">hub.topearebi.com</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://rally.topearebi.com" target="_blank" rel="noopener">
+            <span class="rows__num">02</span>
+            <span class="rows__name">Rally</span>
+            <span class="rows__desc">A focus timer built for body doubling, with shared rooms over WebRTC.</span>
+            <span class="rows__url">rally.topearebi.com</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://readover.topearebi.com" target="_blank" rel="noopener">
+            <span class="rows__num">03</span>
+            <span class="rows__name">Readover</span>
+            <span class="rows__desc">Your Markdown notes and highlights as a shuffled feed. Re-reading, not writing.</span>
+            <span class="rows__url">readover.topearebi.com</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://reflex.topearebi.com" target="_blank" rel="noopener">
+            <span class="rows__num">04</span>
+            <span class="rows__name">Reflex</span>
+            <span class="rows__desc">Rapid recall flashcards in any language. Type the answer, no Enter.</span>
+            <span class="rows__url">reflex.topearebi.com</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-title">
+      <h2 id="how-title">How we build</h2>
+      <p class="how__lede">Every app runs through the same four stages. The result is a static web app: nothing to host, nothing to lose, no account to lock.</p>
+      <ol class="stages">
+        <li><b>Brief</b><span>One person who does the work, one process, one outcome.</span></li>
+        <li><b>Design</b><span>The screen and the flow, agreed before a line is written.</span></li>
+        <li><b>Build</b><span>A static web app. Installable, offline-first, accessible.</span></li>
+        <li><b>Ship</b><span>Live at your own domain, installed from the browser.</span></li>
+      </ol>
+    </section>
+
+    <section class="enquire" id="enquire" aria-labelledby="enquire-title">
+      <h2 id="enquire-title">Work with us</h2>
+      <p>Armature Labs is a trading label of Armature Operations Ltd. Tell us what you want built and we will tell you plainly whether we are the right fit.</p>
+      <a class="btn" href="mailto:dev@labs.armatureops.co.uk?subject=App%20build%20enquiry">Start a build <span aria-hidden="true">&rarr;</span></a>
+      <p class="fine">dev@labs.armatureops.co.uk</p>
+    </section>
   </main>
 
+  <footer class="foot">
+    <div>
+      <b>Armature Labs</b>
+      <p>A trading label of Armature Operations Ltd, registered in England and Wales, company 17432998. Not affiliated with any other similarly named company.</p>
+    </div>
+    <div class="foot__links">
+      <a href="https://armatureops.co.uk">Armature Operations</a>
+      <a href="mailto:dev@labs.armatureops.co.uk">dev@labs.armatureops.co.uk</a>
+    </div>
+  </footer>
 </body>
 </html>
